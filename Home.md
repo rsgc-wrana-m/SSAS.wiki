@@ -1,8 +1,8 @@
-# Attendance
+# SSAS
 
 ## Overview
 
-The system will allow teachers to take attendance of each class, and allow students to potentially see how many lates/absences they have.  Additionally, if a student is late, they will receive an email, and after 5 emails fitz will be informed.  We will save thousands of student tuition dollars in replacing FA WEB.  To conclude, the attendance project is a great way to save the school some money and create a customized attendance system based on the teacher's needs.
+The idea is to create a system, whereby a student can log in and choose a specific assignment they would like to do.  The student can also sort the available projects by various tags, such as “engineering” or “painting”.  Once the student has found a project they like, they choose to accept it, and are given a time limit to submit.  After the student has completed said project, they receive some rewards, whether that be money, points, etc.  On the other end of our site, we have teacher, or administrator access.  An admin will be able to see once a student has accepted a project, and mark a project as complete.  An admin will also be able to create projects, which have a time limit, as well as reward associated with them.  The general idea at this stage is to create a framework which allows for additional features to be implemented at later points in development.
 
 ## Product Backlog (via collection of user stories)
 
